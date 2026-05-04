@@ -86,7 +86,7 @@ environment. The required inputs are:
 
 1. Repoint the path constants at the top of each script to your local
    data layout. There is no central config; constants are defined in each
-   script for transparency.
+   script.
 2. Run `01_phenotyping.py` to produce `phenotypes.csv` and `prs_values.csv`.
 3. Run `02_build_scores.py` to produce per-disease ProRS models and
    z-standardised score CSVs (train + test).
